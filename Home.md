@@ -32,4 +32,4 @@ Green= test dataset
 
 
 ## e. Conclusion
-I have successfully implemented the ICP11! In this ICP I spent more time reading about the LSTM model and the different types of LSTM models for time series forecasting. Also, I learned how to apply that to the AAPL dataset.
+I have successfully implemented the ICP12! In this ICP I spent more time reading about the LSTM model and the different types of LSTM models for time series forecasting. Also, I learned how to apply that to the AAPL dataset.
